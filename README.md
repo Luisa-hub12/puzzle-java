@@ -23,4 +23,4 @@ Prendre une image en 4 x 4 : `duchess_4x4_split.zip` depuis le dossier `enonce`
 
 Adapter le jeu pour permettre de choisir une autre série d'images et un nombre différent de pièces.
 
-Un exemple de tuiles différentes est présente dans `enonce/duke_3x3_split.zip`
+Un exemple de tuiles différentes est présente dans `enonce/duke_3x3_split.zip`# puzzle-java

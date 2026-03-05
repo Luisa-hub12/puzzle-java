@@ -35,7 +35,7 @@ public class ImageApplication extends Application {
 
         VBox root = new VBox(imageView );
         Scene scene = new Scene(root, 800, 600);
-        stage.setTitle("Image!");
+        stage.setTitle("Puzzle !");
         stage.setScene(scene);
         stage.show();
     }
